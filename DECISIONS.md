@@ -2,6 +2,9 @@
 
 Judgment calls made during autonomous runs. Newest first. Ankit reviews and can overrule.
 
+## 2026-11-28 — Backlog empty except items needing Ankit
+- Every "Next"/"Then" item is ticked except TV2 (needs the kids on the real TV) and S1 (`public/sounds/raw/` still missing). Did not start Parked items (Rhyme Match, Shape Hunt, letter-level Word Builder) or invent new work: they were marked lower value for this learner and picking new scope is Ankit's call. Runs will keep doing only the health check (npm ci / test / build) until new items are added.
+
 ## 2026-11-28 — Audio options write-up (#31)
 - Write-up only (`docs/audio-options.md`), no code, nothing bought or signed up for; decision moved to "Needs Ankit".
 - **Recommended hybrid**: Kokoro-82M (Apache-2.0) run once at build time for fixed reading content (≈ 250 words/sentences/stories, ≈ 3–5 MB of clips), family-recorded phonemes (~40 clips, the one thing TTS can't do), Web Speech kept for generated text (word problems, clock, money) and as the fallback.
